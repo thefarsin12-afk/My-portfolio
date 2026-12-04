@@ -1,0 +1,39 @@
+.cnt{
+
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.nav-a:hover{
+    transform: scale(0.9);
+}
+
+.nav-a{
+
+    transition:transform 0.1s linear ;
+}
+
+.me{
+    transition: transform 0.3s linear;
+}
+.me:hover{
+
+    transform: scale(0.9);
+
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#about {
+    scroll-margin-top: 80px;
+}
