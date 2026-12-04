@@ -30,7 +30,7 @@
                         <a class="nav-link active fs-5 text-dark" aria-current="page" href="#about">About</a>
                     </li>
                     <li class="nav-a nav-item">
-                        <a class="nav-link active fs-5 text-dark" aria-current="page" href="#service">Serivices</a>
+                        <a class="nav-link active fs-5 text-dark" aria-current="page" href="#services">Serivices</a>
                     </li>
                     <li class="nav-a nav-item">
                         <a class="nav-link active fs-5 text-dark" aria-current="page" href="#">Project</a>
@@ -120,35 +120,36 @@
 
     <!--About ending-->
 
-    <!---Service Section-->
+    <!---# Section-->
 
-    <section id="service" class="bg-danger p-5 my-5">
-        <div class="container p-5">
-            <div class="row bg-primary p-5">
-                <div class="col-6 border">
-                    <h3>Favarite Skill</h3>
-                    <h1>My Skills</h1>
-                    Lorem ipsum dolor sit amet consectetur adipisici
+    <section id="about" class=" p-5">
+        <div class="container p-5 ">
+            <div class="row g-0 p-5">
+                <div class="col-6 ">
+                    <h3>Favorite <span class="text-success fw-bold">Skill</span></h3>
+                    <h1 class="fw-bold">My Skills</h1>
+                    <p class="text-muted">Technologies and tools I use to build responsive websites,<br> develop backend
+                        applications, and create practical web solutions.</p>
 
-                    <div class="">
-                        <button type="button" class="btn btn-primary w-25 fs-6 fw-bold"
-                            style="height: 50px; width: 150px;">CONTACT
-                            ME</button>
+                    <div class="d-flex justify-content-start">
+                        <button type="button" class="btn btn-success my-3 w-25 fs-6 fw-bold"
+                            style="height: 50px; width: 150px;">CONTACTME</button>
                     </div>
 
                 </div>
-                <div class="col-3 border">
-                    <ul>
+                <div class="col-2 d-flex justify-content-start align-items-center">
+                    <ul class="skill">
                         <li>PYTHON</li>
                         <li>DJANGO</li>
                         <li>DRF</li>
                         <li>MYSQL</li>
                         <li>REST.API</li>
+                        <li>REST.API</li>
                     </ul>
                 </div>
-                <div class="col-3 border">
+                <div class="col-3 d-flex justify-content-start align-items-center">
 
-                    <ul>
+                    <ul class="skill">
                         <li>HTML&CSS</li>
                         <li>BOOTSTRAP & TAILWIND</li>
                         <li>JAVASCRIPT</li>
@@ -159,6 +160,42 @@
 
             </div>
         </div>
+    </section>
+
+    <!--about ending-->
+
+
+    <!--services stating-->
+    <section id="services" class="p-5">
+        <div class="container p-5">
+            <h4 class="text-center fw-bold text-dark">My <span class="fw-bold text-success">Services</span></h4>
+            <h2 class="text-center fw-bold text-dark">What I Do</h2>
+
+            <div class="flex-box my-4 d-flex justify-content-evenly text-center" style="height: 200px;">
+
+                <div class="box rounded-4 d-flex flex-column justify-content-center align-items-center bg-warning-subtle "
+                    style="width: 30%;">
+                    <h2>🙌</h2>
+                    <h3 class="text-dark">Web Development</h3>
+                    <p class="text-muted">Building responsive and user-friendly websites using modern web technologies.
+                    </p>
+                </div>
+                <div class="box rounded-4 d-flex flex-column justify-content-center align-items-center bg-primary-subtle "
+                    style="width: 30%;">
+                    <h2>🙌</h2>
+                    <h3 class="text-dark">Backend Development</h3>
+                    <p class="text-muted">Developing secure backend applications and REST APIs using Python and Django.
+                    </p>
+                </div>
+                <div class="box rounded-4 d-flex flex-column justify-content-center align-items-center bg-body-tertiary "
+                    style="width: 30%;">
+                    <h2>🙌</h2>
+                    <h3 class="text-dark">Database Management</h3>
+                    <p class="text-dark">Designing and managing databases to store and organize application data
+                        efficiently.</p>
+                </div>
+            </div>
+
     </section>
 
 </body>
