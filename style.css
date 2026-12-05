@@ -1,14 +1,18 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
 .cnt{
 
     min-height: calc(100vh - 80px);
     display: flex;
     justify-content: center;
     align-items: center;
-}
-
-body{
-    margin: 0;
-    padding: 0;
 }
 
 .nav-a:hover{
@@ -24,22 +28,82 @@ body{
     transition: transform 0.3s linear;
 }
 .me:hover{
-
     transform: scale(0.9);
-
-
 }
 
-html{
-    scroll-behavior: smooth;
+#home {
+    scroll-margin-top: 70px;
 }
-
 #about {
+    scroll-margin-top: 80px;
+}
+#services {
+    scroll-margin-top: 80px;
+}
+#project {
+    scroll-margin-top: 80px;
+}
+#contact {
     scroll-margin-top: 80px;
 }
 
 
 .skill{
-
     list-style: circle;
+}
+
+.box{
+    transition: transform 0.3s ease-in-out;
+}
+
+.box:hover{
+    transform: translateY(-2%) ;
+    
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    line-height: 1.6;
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+    box-shadow: 1px 5px 10px rgb(179, 179, 179);
+}
+
+.project-card >a{
+
+    text-decoration: none;
+    color: inherit;
+    font-size: 20px;
+    font-weight: 600;
+    line-height:25px;
+}
+
+.project-card h4 {
+    line-height: 1.4;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.project-card p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.project-card .tech {
+    margin-top: auto;
+    font-size: 15px;
+}
+
+.project-card .status {
+    margin-bottom: 0;
+    font-size: 14px;
+    color:green;
+
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
 }
