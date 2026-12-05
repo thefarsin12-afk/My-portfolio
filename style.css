@@ -107,3 +107,285 @@ body{
 .project-card:hover {
     transform: translateY(-5px);
 }
+
+
+
+/* =========================
+   TABLET: 768px - 991px
+========================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    /* HOME */
+    #home .right-area,
+    #home .left-area {
+        width: 50%;
+    }
+
+    #home .right-area h1 {
+        font-size: 30px;
+    }
+
+    #home .right-area h3 {
+        font-size: 19px;
+    }
+
+    #home .left-area {
+        padding: 15px !important;
+    }
+
+    #home .me {
+        width: 85% !important;
+    }
+
+    #home .r-b {
+        width: auto !important;
+        padding: 8px 20px;
+    }
+
+    #home .right-area .mt-4 {
+        width: 50% !important;
+    }
+
+    /* ABOUT */
+    #about {
+        padding: 25px !important;
+    }
+
+    #about > .container {
+        padding: 25px !important;
+    }
+
+    
+
+    #about .right-area{
+        display: none;
+    }
+     
+    #about .container{
+        width: 100%;
+
+    }
+     
+    #about .left-area{
+        width: 100% !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+    }
+
+    #about .btn{
+        width: 130px !important;
+        height: 40px !important;
+    }
+
+    #about .me {
+        display: none;
+    }
+
+    /* Hide About button */
+    #about .r-b {
+        display: none !important;
+    }
+
+    /* SKILLS */
+    #skill .container,
+    #skill .row {
+        padding: 20px !important;
+    }
+
+    #skill .row > div:first-child {
+        width: 45%;
+    }
+
+    #skill .row > div:nth-child(2),
+    #skill .row > div:nth-child(3) {
+        width: 27.5%;
+    }
+
+    /* SERVICES */
+    #services .container {
+        padding: 25px !important;
+    }
+
+    .flex-box {
+        gap: 12px;
+    }
+
+    .box {
+        width: 32% !important;
+        padding: 10px !important;
+    }
+
+    .box h4 {
+        font-size: 17px;
+    }
+
+    .box p {
+        font-size: 14px;
+    }
+
+    /* PROJECTS */
+    #project .container {
+        padding: 15px !important;
+    }
+}
+
+
+/* =========================
+   MOBILE: 0px - 767px
+========================= */
+
+@media (max-width: 767px) {
+
+    /* HOME */
+    .cnt {
+        min-height: auto;
+        padding: 50px 0;
+    }
+
+    #home .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #home .right-area,
+    #home .left-area {
+        width: 100% !important;
+    }
+
+    #home .right-area h1 {
+        font-size: 28px;
+    }
+
+    #home .right-area h3 {
+        font-size: 19px;
+    }
+
+    #home .r-b {
+        width: auto !important;
+        padding: 10px 25px;
+    }
+
+    #home .right-area .mt-4 {
+        width: 100% !important;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    #home .left-area {
+        margin: 15px 0 !important;
+    }
+
+    /* Hide Home photo */
+    #home .me {
+        display: none !important;
+    }
+
+    /* ABOUT */
+    #about {
+        padding: 20px !important;
+    }
+
+    #about > .container {
+        flex-direction: column;
+        padding: 15px !important;
+    }
+
+    #about .right-area,
+    #about .left-area {
+        width: 100% !important;
+    }
+
+    #about .right-area {
+        text-align: center;
+    }
+
+    /* Hide About photo */
+    
+    /* SKILLS */
+    #skill .container,
+    #skill .row {
+        padding: 15px !important;
+    }
+
+    #skill .row > div {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    
+    #skill .text-skill{
+        text-align: center;
+    }
+
+    /* SERVICES */
+    #services {
+        padding: 20px !important;
+    }
+
+    #services .container {
+        padding: 15px !important;
+    }
+
+    .flex-box {
+        flex-direction: column;
+        height: auto !important;
+        gap: 20px;
+    }
+
+    .box {
+        width: 100% !important;
+        min-height: 200px;
+        margin-bottom: 0 !important;
+    }
+
+    /* PROJECTS */
+    #project {
+        padding: 20px !important;
+    }
+
+    #project .container {
+        padding: 10px !important;
+    }
+
+    /* CONTACT */
+    #contact {
+        padding: 30px 15px !important;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE: 0px - 480px
+========================= */
+
+@media (max-width: 480px) {
+
+    #home .right-area h1 {
+        font-size: 25px;
+    }
+
+    #about h2 {
+        font-size: 25px;
+    }
+
+    #about .btn{
+        width: 122px !important;
+        height: 40px !important;
+    }
+
+    .project-card {
+        padding: 15px !important;
+    }
+
+    .project-card > a {
+        font-size: 18px;
+    }
+
+    #skill .text-skill{
+        text-align: center;
+    }
+}
