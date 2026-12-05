@@ -303,6 +303,11 @@ body{
         text-align: center;
     }
 
+    #about .btn{
+        width: 130px !important;
+        height: 40px !important;
+    }
+
     /* Hide About photo */
     
     /* SKILLS */
