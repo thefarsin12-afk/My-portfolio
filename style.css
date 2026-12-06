@@ -336,14 +336,16 @@ body{
     
     #skill .text-skill{
         text-align: center;
+
     }
 
     #skill .skill1{
         display: flex;
         flex-direction: column;
-        margin-left: 190px;
+        margin-left: 100px;
         margin-top:-190px !important ;
     }
+
 
     /* SERVICES */
     #services {
